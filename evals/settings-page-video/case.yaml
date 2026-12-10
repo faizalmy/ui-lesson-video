@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: settings-page-video
+expected_outcome: |
+  A finished 1080x1920 mp4 that teaches one detail on the user's own settings page, in the user's look: the mistake first, why, the fix before the middle, proof, and lines to keep. Numbers are measured on the page. Nothing is posted or paid for. The reply says what was staged and what wasn't checked.
+context:
+  scaffold_script: place-files.sh

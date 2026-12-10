@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Recorder</title>
+<!-- The example part: a small recorder made for this starter, so the film works before you have a page of your own. Point film/states.mjs at your real interface instead. -->
+<style>
+  @font-face { font-family: Inter; src: url(../public/fonts/inter.woff2) format("woff2"); font-weight: 100 900; }
+  * { box-sizing: border-box; margin: 0; }
+  body { font: 15px/1.4 Inter, sans-serif; color: #10231c; background: #e6ece8; padding: 24px; -webkit-font-smoothing: antialiased; }
+  .recorder { width: 342px; background: #fff; border-radius: 18px; padding: 22px 22px 8px; }
+  h1 { font-size: 17px; font-weight: 650; letter-spacing: -0.012em; line-height: 24px; }
+  .since { color: #55655e; font-size: 14px; line-height: 20px; }
+  .now { display: flex; align-items: center; margin: 18px 0 20px; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; background: #cf3f2a; margin-right: 12px; }
+  .time { font-size: 44px; line-height: 48px; font-weight: 600; letter-spacing: -0.02em; margin-right: 16px; }
+  button { font: 600 16px/44px Inter, sans-serif; letter-spacing: -0.01em; height: 44px; padding: 0 20px; border: 0; border-radius: 12px; background: #10231c; color: #fff; }
+  ul { list-style: none; padding: 0; }
+  li { display: flex; justify-content: space-between; height: 49px; font-size: 17px; line-height: 48px; border-top: 1px solid #e3eae6; }
+  li b { font-weight: 500; }
+  li span { color: #33453d; font-weight: 500; }
+</style>
+<main class="recorder">
+  <h1>North wall, second visit</h1>
+  <p class="since">Recording since 9:41</p>
+  <div class="now"><i class="dot"></i><span class="time">11:08</span><button type="button">Stop</button></div>
+  <ul>
+    <li><b>Kitchen ceiling</b><span>11:17</span></li>
+    <li><b>Lower stairwell</b><span>28:40</span></li>
+    <li><b>Boiler room</b><span>21:11</span></li>
+    <li><b>Roof hatch</b><span>10:49</span></li>
+  </ul>
+</main>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "ui-lesson",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "film": "node film/film.mjs",
+    "studio": "remotion studio",
+    "board": "remotion still Board out/board.png",
+    "picture": "python3 tools/lesson.py --drawing && remotion render Lesson out/picture.mp4 --muted --crf=1 --image-format=png --color-space=bt709",
+    "cover": "remotion still Cover out/cover.png",
+    "types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.540",
+    "@remotion/fonts": "4.0.540",
+    "playwright-core": "1.65.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.540"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}

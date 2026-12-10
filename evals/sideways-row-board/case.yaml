@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: sideways-row-board
+expected_outcome: |
+  A script and a storyboard that teach one thing on the user's own row: it looks finished when it ends at a whole card, and a fade on the side with more says otherwise. The fade is the page's own, filmed and not redrawn, right at the start, the middle and the end. The viewer sees how much was hidden. Nothing is rendered to the end, posted or paid for.
+context:
+  scaffold_script: place-files.sh

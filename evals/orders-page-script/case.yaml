@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: orders-page-script
+expected_outcome: |
+  One lesson in one plain sentence, about a flaw that's really on the orders page and was tried there, and a short script with what's on screen beside each line, a source or measurement per line, and lines to keep written for designers. It asks whether it's clear and builds nothing.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: round-buttons-script
+expected_outcome: |
+  A short script about the space inside the round buttons, true for booking.html, that someone who doesn't code can follow. Every number, in the headlines, the voice and drawn on the part, says what it counts, or a comparison takes its place. It stops and asks whether it's clear.
+context:
+  scaffold_script: place-files.sh

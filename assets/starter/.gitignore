@@ -1,0 +1,10 @@
+node_modules
+out
+public/part/*
+!public/part/meta.json
+sound/fx
+sound/bed.wav
+sound/mix.wav
+sound/voice.wav
+sound/heard.json
+film/signin.json

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orders - Loam</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; background: #f0ebe4; color: #2c2420; font: 15px/1.45 Georgia, serif }
+  main { max-width: 820px; margin: 36px auto; padding: 0 20px }
+  h1 { font-size: 28px; margin: 0 0 16px }
+  .bar { display: flex; justify-content: space-between; margin-bottom: 14px }
+  input { height: 38px; width: 260px; padding: 0 12px; border: 1px solid #b7a99c; border-radius: 8px; background: #fffdfa; font: inherit }
+  table { width: 100%; border-collapse: collapse; background: #fffdfa }
+  th, td { text-align: left; padding: 13px 16px; border-bottom: 1px solid #e2d8cd } th { font-size: 13px; cursor: pointer }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 5px }
+  .paid { background: #4c8c4a } .late { background: #c0473b } .sent { background: #c99a2e }
+  nav { display: flex; gap: 8px; align-items: center; margin-top: 14px } button { height: 34px; padding: 0 14px; border: 1px solid #b7a99c; border-radius: 8px; background: #fffdfa; font: inherit }
+</style>
+<main>
+  <h1>Orders</h1>
+  <div class="bar"><input placeholder="Search orders" aria-label="Search orders"></div>
+  <table><thead><tr><th data-k="0">Order</th><th data-k="1">Customer</th><th data-k="2">Date</th><th data-k="3">Amount</th><th data-k="4">Status</th></tr></thead><tbody></tbody></table>
+  <nav><button id="prev">Back</button><button id="next">Next</button><span id="at"></span></nav>
+</main>
+<script>
+const names = ['Ines Duarte', 'Tom Okafor', 'Priya Raman', 'Lukas Brandt', 'Mei Tanaka', 'Aoife Byrne', 'Noor Haddad', 'Jonas Lind', 'Carla Rossi', 'Ben Whitlock', 'Sofia Marin', 'Yusuf Kaya', 'Hanna Virtanen', 'Pedro Alves'];
+const all = Array.from({ length: 42 }, (_, i) => ['#' + (2041 + i), names[(i * 5) % 14], `0${1 + i % 9}/0${1 + (i * 3) % 9}/26`, '$' + [18, 240, 9, 1120, 76, 305, 64, 2, 98, 410][i % 10] + '.00', ['paid', 'late', 'sent'][(i * 7) % 3]]);
+let rows = all, page = 0; const size = 8, body = document.querySelector('tbody');
+const draw = () => { body.innerHTML = rows.slice(page * size, page * size + size).map(r => `<tr>${r.slice(0, 4).map(c => `<td>${c}</td>`).join('')}<td><span class="dot ${r[4]}"></span></td></tr>`).join(''); document.getElementById('at').textContent = `Page ${page + 1}`; };
+document.querySelector('input').oninput = e => { const q = e.target.value.toLowerCase(); rows = all.filter(r => r.join(' ').toLowerCase().includes(q)); draw(); };
+document.querySelectorAll('th').forEach(t => t.onclick = () => { rows = [...rows].sort((a, b) => a[t.dataset.k] < b[t.dataset.k] ? -1 : 1); draw(); });
+document.getElementById('next').onclick = () => { if ((page + 1) * size < all.length) page++; draw(); };
+document.getElementById('prev').onclick = () => { if (page) page--; draw(); };
+draw();
+</script>
+</html>
