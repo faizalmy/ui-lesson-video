@@ -50,7 +50,7 @@ Copy the starter, because the script lives in it. Nothing has to be installed ye
 cp -R <this skill's folder>/assets/starter ./<lesson-name>
 ```
 
-Write `lesson.json`: the sentence (`about`), each headline with its beat, what's on screen and the source (`lines`), the small lines (`tags`) and the last frame (`list`). What's in it now belongs to the example, so empty `sound.cues` and `sound.quiet` too. They come back in step 6. `python3 tools/lesson.py` prints the script in plain words, and warns about what's too long, too wide or left over. What you measured, and the answers to the [seven questions](references/checks.md#the-seven-questions) with their evidence, go in `notes.md` beside it.
+Write `lesson.json`: the sentence (`about`), each headline with its beat, what's on screen and the source (`lines`), the small lines (`tags`) and the last frame (`list`). What's in it now belongs to the example, so empty `sound.cues` and `sound.quiet` too. They come back in step 6. `python3 tools/lesson.py` prints the script in plain words, and warns about what's too long, too wide or left over. Write the voice as full sentences, every step spelled out, and test it on a cold listener before you send it ([how](references/lesson.md#spell-out-every-step)). What you measured, and the answers to the [seven questions](references/checks.md#the-seven-questions) with their evidence, go in `notes.md` beside it.
 
 Send the user the short message that [lesson.md](references/lesson.md#what-to-show-the-user) describes, and wait. If they only wanted an idea or a script, you're done here.
 
@@ -83,6 +83,7 @@ The video, cover, subtitles and caption, with what was staged and what you didn'
 - **Never make up a lesson, a number or a source.** Every claim in the script has a link or a measurement behind it, or it goes.
 - **One lesson.** When a second good point turns up, it's the next video.
 - **Show it, don't write it.** Seven words in a headline at most, and no text panels. If the picture needs a paragraph, choose another picture.
+- **Spell out every step in the voice.** Explain the setting before the mistake (what the thing is, what each mark means, what the keys do), then say each action and its result as a full sentence, with one name per thing. Keep it general: "a product in the middle of the list", never the demo's own data. Short headlines on screen, full sentences spoken. Test the spoken words on a cold listener step by step before filming: [lesson.md](references/lesson.md#spell-out-every-step).
 - **Every number says what it counts**, on the mark, in the headline and in the voice: "9 px", "3 cards", "twice the space". You've been measuring for an hour and know what the 6 is. The viewer sees a 6.
 - **Start with the viewer.** The first frame shows the mistake happening and asks about their own interface. Logos and greetings can wait.
 - **The fix carries the video.** It lands before the middle, and then people see it work.
