@@ -62,7 +62,7 @@ If it needs "and" twice, it's two videos. If it needs padding, flex or baseline,
 
 ## The story
 
-This order is put together from lessons that were watched a lot. Times are for a 30-second video about something the viewer can see at a glance. A lesson about behavior (a key, a click, a popup) needs the setting explained first and every step spoken, so it runs 60 to 80 seconds: see [Spell out every step](#spell-out-every-step).
+This order is put together from lessons that were watched a lot. Times are for a 30-second video about something the viewer can see at a glance. A lesson about behavior (a key, a click, a popup) still hooks by 3 s, then needs the setting explained and every step shown, so it runs 60 to 80 seconds: see [Spell out every step](#spell-out-every-step).
 
 | | What happens | Why |
 |---|---|---|
@@ -82,7 +82,7 @@ This order is put together from lessons that were watched a lot. Times are for a
 
 ## The words
 
-- **One headline at a time, 7 words at most** on one or two lines of about 20 letters. That limit is for what's on screen at once, not for what's said: a full spoken sentence is shown as two or three headlines in a row, each a piece of it, in the order it's said, and 14 words on screen while the interface is moving. The last frame may hold 28, with the headline, the small lines and "One, Two, Three" counted. People can't read and watch at once.
+- **One headline at a time, 7 words at most** on one or two lines of about 20 letters. That limit is for what's on screen at once, not for what's said. A full spoken sentence is shown as two or three headlines in a row, each a piece of it, in the order it's said. Or the headline shows a short form and the sentence goes in `{}` (below). Either way, at most 14 words are on screen while the interface moves, a typed prompt included. Pieces of about 5 words every 2 seconds sit near the 14 letters a second `tools/check.py` allows, so read them at phone size. The last frame may hold 28, with the headline, the small lines and "One, Two, Three" counted. People can't read and watch at once.
 - No text panels, no code on screen, no paragraph under the headline.
 - Headline and voice say the same thing. Where they must differ, the headline shows the short form: `9_px.{nine_pixels.}`
 - **Every number says what it counts.** One video got as far as the upload with "6 beside the van" and "so 6 looks like 3", and its owner stopped it: viewers don't know what the 6 is.
@@ -103,22 +103,22 @@ Then read only the spoken words, without the headlines and the picture. Someone 
 
 ## Spell out every step
 
-Short words on screen, full sentences in the voice. A script written as headlines ("Escape keeps your cell." "Popup starts on Cancel.") reads well to whoever measured it and loses everyone else: one draft was sent back twice, "viewers don't understand your narration" and then "don't shorthand, make a detailed script", before a word of it was filmed. Assume the viewer doesn't build software, has never seen this interface, and is watching on a phone with the sound on.
+A script written as headlines ("Escape keeps your cell." "Popup starts on Cancel.") reads well to whoever measured it and loses everyone else: one draft came back twice as too terse to follow, before a word of it was filmed. Assume the viewer doesn't build software, has never seen this interface, and may watch on a phone with the sound off. If the video has a voice, it speaks every step as a full sentence and the headlines show pieces of it. Without one, the headlines carry the steps, still 7 words at a time, and the picture has to show every action.
 
-**Explain the setting before the mistake.** The viewer can't see a mistake in a thing they don't understand yet. Before anything goes wrong, say:
+**Open on something they already know, by 3 seconds.** "In Excel, Escape keeps you on the same cell. Does your table do that?" That's the hook: the rule, working in a thing everyone has used, and a question about their own. The first frame already shows the interface it's about.
 
-- what the thing is and who it's for: "Claude Code can build you a table like this one, for your products."
+**Then explain the setting, before anything goes wrong.** The viewer can't see a mistake in a thing they don't understand yet. Say:
+
+- what the thing is and who it's for: "Your coding agent can build you a table like this one, for your products."
 - what each mark on screen means: "The black box shows which cell you are on."
 - what the controls do, and why anyone uses them: "The arrow keys move that box, one cell at a time. That is faster than the mouse when you go through a long list."
-
-**Open on something they already know.** "If you use Excel or Google Sheets, you know this. Press Escape, and you stay on the same cell." The familiar version is the rule, shown working, before you show it broken.
 
 **Every step is a sentence: who does what, and what happens.** Not "Right-click, Delete, popup" but:
 
 > Say you are on a product in the middle of the list. You right-click it and choose Delete row. A popup asks if you want to delete this row. You change your mind, so you press Escape.
 
 - Name the key and the menu item with the same words the screen shows, so the eye can find them. Don't read out the demo's data (a product name, a cell's value): say what it is in general, "a product in the middle of the list", "the same cell", "the next row". The data is only there to fill the table, and a viewer whose table holds other things should still hear their own.
-- One action per sentence, and the picture shows that action as it's said: the key appears as "Escape" is spoken, the menu opens on "right-click".
+- One action per sentence, and the picture shows that action just before its word: the key appears, then "Escape" is said.
 - Say what happened after each action, even when it's on screen: "the popup closes, the row stays, and the black box is back on the same cell."
 
 **Say the consequence in the viewer's terms, not the builder's.** "Focus is lost" means nothing to them. "No cell is selected. The arrow keys no longer move anything. You have to grab the mouse and find your row again, halfway down the list." is a thing that has happened to them.
@@ -127,14 +127,18 @@ Short words on screen, full sentences in the voice. A script written as headline
 
 **Say it in the voice when something is broken on purpose.** "In a badly built table, the black box is now gone." The caption saying it isn't enough for someone who only listens.
 
-**The fix is spoken word for word, as a line they can paste.** "So tell Claude Code this, word for word: when a popup closes, keep the same cell selected." Then the same test as before, step by step, now working. Then the check, also as steps: "Open the popup, press Escape, press down, and check the box moved."
+**The fix is given word for word, as a line they can paste.** "So tell your coding agent this, word for word: when a popup closes, keep the same cell selected." Then the same test as before, step by step, now working. Then the check, also as steps: "Open the popup, press Escape, press down, and check the box moved."
 
-**Keep it moving.** More words mean a longer video, so every sentence gets its own picture: the camera goes to what the sentence names, a key appears, the menu opens. Show each action as it happens, never as a cut to its result. On one reel the first draft only swapped stills, and the note was "add more detailed motions to show viewers". What it needed:
-  - a key press per step, with the marker sliding one cell per press ("one cell at a time" is three presses, not one jump), and a quick run of presses for "faster than the mouse"
-  - the pointer resting on the menu item long enough for its hover highlight to show before the click
-  - something leaving visibly: the selection box growing and fading away as the popup closes, with the camera holding still until it's gone. A dashed outline of where it was read as the box still being there
-  - ink drawn round what the voice names, when it names it: the box when it's introduced, again when it comes back, the button that's picked, the row that survived, the box that moved
-  - the line to give the AI agent typing out under its label as the voice says it, like a prompt A long sentence over a still frame is where people swipe; in a test, a two-line warning read over a frozen popup was the one place the listener said they'd leave. Cut lines like that; don't speed the voice up.
+**Show each action as it happens, never as a cut to its result.** One motion per action, not more motion overall. A draft that only swapped stills under a detailed voice was sent back for more motion. What each action needed:
+  - a key press per step, with the box moving one cell per press: "one cell at a time" is three presses, not one jump
+  - the pointer resting on the menu item until its hover shows, then the click
+  - something leaving visibly, with the camera still until it's gone
+  - ink round what the voice names, as it's named
+  - the line for the agent typing out as it's said
+
+How to film each step is in [film.md](film.md#film-the-part), how to draw it in [look.md](look.md#marks).
+
+A long sentence over a still frame is where people swipe; in a test, a two-line warning read over a frozen popup was the one place the listener said they'd leave. Cut lines like that; don't speed the voice up.
 
 **Test it on a cold listener, step by step, before anything is filmed.** Give a reader who doesn't build software (a person is best; a fresh AI told to play one is second best) only the spoken words, one step at a time, with a line on what's on screen. After each step ask: what just happened, what would you do now, and is there anywhere you'd swipe away? Any answer that's wrong, vague or "not sure" means that line gets rewritten, then test again. Lines this caught on one script: "your place is gone" (place of what?), "the popup starts on Cancel" (starts how?), and the long warning above. Still send the script to the user afterwards: a person has to say it's clear.
 

@@ -40,7 +40,7 @@ After a change to the sound only, `mix.py` and `finish.py` are enough. After a c
 | hard to read | Two colors are too close |
 | the sound isn't the latest mix | Run `finish.py` again |
 
-A sheet can catch a motion halfway, such as a box sliding between two cells that looks like two boxes. Before fixing it, render the few frames around that moment. If each one is right, it's the motion.
+A sheet can catch a motion halfway, such as a box sliding between two cells that looks like two boxes. Before fixing it, render the few frames around that moment: `npx remotion still Lesson out/f.png --frame=N` for each. If each one is right, it's the motion.
 
 During fast camera moves the one-frame check sees only big mistakes. If the picture changes while the camera moves, make a sheet of that moment.
 

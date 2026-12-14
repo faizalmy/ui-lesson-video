@@ -72,10 +72,10 @@ Draw as little as possible, next to the thing, at the moment it's said. Take it 
 | what it does now | `Note`: "moves 0 px" |
 | somebody taps | `Finger`, where it doesn't hide what changes, and beside the words unless tapping them is the point. `at={middle(mark("wrong", "button"))} press={hit(n, beat("fix", 1.5))}`. In a swipe it travels exactly as far as the cards, `at={[210 - value(name, "x"), 90]}`, and lifts off while they're still moving |
 | this piece goes there | `Cut`, filmed on its own |
-| it moves one step per press | A `Box` that slides from one measured cell to the next in about 0.15 s on each press, then the next state's picture takes over. A jump between pictures hides the step |
-| it's gone | The box grows a few px and fades over about 0.7 s, while the camera holds still. A dashed outline of where it was looks like it's still there |
-| say this to the AI | The line types itself out under its label as the voice reads it, with a caret, like a prompt |
-| this is the one the voice means | A line drawn round it as the word is said, gone before the camera moves on |
+| it moves one step per press | `Box`, its rect mixed (`mix`) from one measured cell to the next over about 0.3 beat on each press, then the next state's picture takes over. A jump between pictures hides the step |
+| it's gone | `Box` on its last place, growing a few px with `pad` and fading over about 1.5 beats, while the camera holds still. A dashed `Box` there looks like it's still there |
+| this is the one the voice means | `Box` round it, drawn as the word is said, gone before the camera moves on |
+| say this to the agent | No kit piece: write it in `Lesson.tsx`. The line types itself out under its label as the voice reads it, like a prompt. It counts toward the 14 words on screen |
 
 Positions and numbers come from `mark("state", "name")`, or from `value` if a function measured them, never typed by hand. If you need a new kind of mark, write it in `Lesson.tsx` with the same ink. Inside `Stage`, `useContext(Scale)` is the camera's zoom: divide by it, and a line stays 5 px thick however close the camera is.
 
